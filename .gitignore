@@ -1,0 +1,8 @@
+# Downloaded Wine source tarballs
+wine-*.tar.xz
+
+# Extracted Wine source trees (fetched + built by build.sh)
+wine-*/
+
+# Build logs / scratch output
+*.log
